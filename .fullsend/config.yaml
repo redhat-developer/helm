@@ -15,11 +15,12 @@ roles:
 allowed_remote_resources:
     - https://raw.githubusercontent.com/fullsend-ai/fullsend/
     - https://raw.githubusercontent.com/fullsend-ai/agents/
-create_issues:
-    allow_targets:
-        repos:
-            - redhat-developer/helm
-            - fullsend-ai/fullsend
+tracker:
+    github:
+        allowed_targets:
+            repos:
+                - redhat-developer/helm
+                - fullsend-ai/fullsend
 inference:
     project: it-gcp-helm-ai
     wif_provider: projects/645606135995/locations/global/workloadIdentityPools/fullsend-inference/providers/gh-redhat-developer-helm
